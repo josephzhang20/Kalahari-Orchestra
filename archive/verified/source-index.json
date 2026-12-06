@@ -1,0 +1,92 @@
+[
+  {
+    "path": "archive/verified/mvp1.ino",
+    "originalFilename": "mvp1.ino",
+    "sha256": "c93b661f4d5a629cca79106b1309e9430f374383e1f0c5162ac92460cdae7384",
+    "sourceFileMtimeLocal": "2026-11-22T17:03:01.951704",
+    "sourceBytes": 4939,
+    "archivedOn": "2026-12-06",
+    "verification": "Exact byte copy of located source. Not a new firmware release, Git commit date, compilation or hardware certification."
+  },
+  {
+    "path": "archive/verified/mvp2.ino",
+    "originalFilename": "mvp2.ino",
+    "sha256": "2179d4106d40416fa1fb971514d1d2394a8ce3202a8993493a3da086628980ef",
+    "sourceFileMtimeLocal": "2026-11-22T20:02:12.905813",
+    "sourceBytes": 5455,
+    "archivedOn": "2026-12-06",
+    "verification": "Exact byte copy of located source. Not a new firmware release, Git commit date, compilation or hardware certification."
+  },
+  {
+    "path": "archive/verified/mvp3.ino",
+    "originalFilename": "mvp3.ino",
+    "sha256": "cab854765b040ac512683512a5f5265fc75b63b2e8a9b2e07151b418574a51de",
+    "sourceFileMtimeLocal": "2026-11-27T17:13:20.030451",
+    "sourceBytes": 10721,
+    "archivedOn": "2026-12-06",
+    "verification": "Exact byte copy of located source. Not a new firmware release, Git commit date, compilation or hardware certification."
+  },
+  {
+    "path": "archive/verified/guiro_test.ino",
+    "originalFilename": "guiro_test.ino",
+    "sha256": "3b8960f55412bd95a307d406e1f540f30a7f2f842277e3305b42aa3578de2596",
+    "sourceFileMtimeLocal": "2026-12-04T12:21:36.987894",
+    "sourceBytes": 1081,
+    "archivedOn": "2026-12-06",
+    "verification": "Exact byte copy of located source. Not a new firmware release, Git commit date, compilation or hardware certification."
+  },
+  {
+    "path": "archive/verified/guiromax_suceed.ino",
+    "originalFilename": "guiromax_suceed.ino",
+    "sha256": "9ba524b5119e340f4f6602d6caafb17f1e065daf0603b1a5a2f4a328017a9b16",
+    "sourceFileMtimeLocal": "2026-12-04T13:46:33.783640",
+    "sourceBytes": 1925,
+    "archivedOn": "2026-12-06",
+    "verification": "Exact byte copy of located source. Not a new firmware release, Git commit date, compilation or hardware certification."
+  },
+  {
+    "path": "archive/verified/stepsequencer_1st_sucess.ino",
+    "originalFilename": "stepsequencer_1st_sucess.ino",
+    "sha256": "608e5bff2e7398413c2e791de2a78bf871e26588f84610ca43c5a24b3d1ec406",
+    "sourceFileMtimeLocal": "2026-12-04T15:04:36.603688",
+    "sourceBytes": 8305,
+    "archivedOn": "2026-12-06",
+    "verification": "Exact byte copy of located source. Not a new firmware release, Git commit date, compilation or hardware certification."
+  },
+  {
+    "path": "archive/verified/Kalahari_Partial_Test.ino",
+    "originalFilename": "Kalahari_Partial_Test.ino",
+    "sha256": "f4f17eaee57ec80d11be429852139dbfce8a3e9c362b8f324120c80c44f76605",
+    "sourceFileMtimeLocal": "2026-12-04T16:55:27.549999",
+    "sourceBytes": 7755,
+    "archivedOn": "2026-12-06",
+    "verification": "Exact byte copy of located source. Not a new firmware release, Git commit date, compilation or hardware certification."
+  },
+  {
+    "path": "archive/verified/Kalahari_Partial_Test_Startup.ino",
+    "originalFilename": "Kalahari_Partial_Test_Startup.ino",
+    "sha256": "6c2b06143f5f753730f0f23b824b4837b86008fb0296462f814d2518de397686",
+    "sourceFileMtimeLocal": "2026-12-04T17:02:40.209184",
+    "sourceBytes": 8232,
+    "archivedOn": "2026-12-06",
+    "verification": "Exact byte copy of located source. Not a new firmware release, Git commit date, compilation or hardware certification."
+  },
+  {
+    "path": "archive/verified/lcd_test.ino",
+    "originalFilename": "lcd_test.ino",
+    "sha256": "d848f86475b1dfe54154404d4b465a0998d00cd24016884d13d02e77d71fb331",
+    "sourceFileMtimeLocal": "2026-11-25T18:42:55.423949",
+    "sourceBytes": 262,
+    "archivedOn": "2026-12-06",
+    "verification": "Exact byte copy of located source. Not a new firmware release, Git commit date, compilation or hardware certification."
+  },
+  {
+    "path": "archive/verified/testsoldering.ino",
+    "originalFilename": "testsoldering.ino",
+    "sha256": "6091016b30b91ada465c0078528676795aa2a104cd43f489ba339c18c81ffac2",
+    "sourceFileMtimeLocal": "2026-11-30T16:28:05.317569",
+    "sourceBytes": 453,
+    "archivedOn": "2026-12-06",
+    "verification": "Exact byte copy of located source. Not a new firmware release, Git commit date, compilation or hardware certification."
+  }
+]
